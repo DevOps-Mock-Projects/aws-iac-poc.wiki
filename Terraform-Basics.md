@@ -1,4 +1,4 @@
-# Terraform Project Files Basics:
+# Terraform Project Files Basics
 
 ## versions.tf
 Keeps Terraform and Provider versions/source information separate from infrastructure logic. For example:
@@ -221,7 +221,7 @@ module "subnets" {
 
 ```
 
-## Additional Information: Terraform versioning syntax examples:
+## Terraform versioning syntax examples
 
 | **Operator**  | **Example**         | **Allowed Versions** | **Not Allowed** | **Behavior** |
 |--------------|-------------------|----------------------|-----------------|--------------|
@@ -239,7 +239,7 @@ module "subnets" {
 
 
 
-## References:
+## References
 - https://developer.hashicorp.com/terraform/language
 
 
