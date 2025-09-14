@@ -1,6 +1,6 @@
 # Terraform Project Files Basics:
 
-## **versions.tf** : 
+## versions.tf
 Keeps Terraform and Provider versions/source information separate from infrastructure logic. For example:
 ```
 terraform {
@@ -14,7 +14,7 @@ terraform {
 }
 ```
 
-## **providers.tf** : 
+## providers.tf
 Keeps provider configs/settings separate, allowing multiple providers if needed. For example:
 ```
 provider "aws" {
@@ -41,7 +41,7 @@ provider "aws" {
 }
 ```
 
-### Commands For Configuring AWS Profiles:
+### Configuring AWS Profiles
 Using profiles we can connect various AWS accounts from the same CLI.
 
 ```shell
@@ -98,7 +98,7 @@ $ env | grep AWS
 AWS_PROFILE=sriram
 ```
 
-### Example of using same provider with different alias:
+### Using same provider with different alias
 If `providers.tf` contains:
 ```
 provider "aws" {
@@ -126,7 +126,7 @@ resource "aws_s3_bucket" "account2_bucket" {
 ```
 
 
-## **variables.tf** / **input.tf** : 
+## variables.tf / input.tf
 Centralizes configurable input variable values like region, profile, resource names, etc. For example:
 
 ```
@@ -169,7 +169,7 @@ resource "some_resource" "a" {
 }
 ```
 
-## main.tf :
+## main.tf
 Focuses on infrastructure without cluttering version and provider details. For example:
 ```
 resource "aws_s3_bucket" "my_bucket" {
@@ -179,7 +179,7 @@ resource "aws_s3_bucket" "my_bucket" {
 ```
 
 
-## outputs.tf :
+## outputs.tf
 Defines outputs that can be used by other modules or displayed in CLI. For example:
 ```
 output "s3_bucket_name" {
@@ -220,12 +220,6 @@ module "subnets" {
 
 
 ```
-
-> [!TIP]  
-> 
-
-
-
 
 ## Additional Information: Terraform versioning syntax examples:
 
