@@ -1,4 +1,4 @@
-# Terraform Project Files Basics
+# Terraform Project Structure / Common Files Setup
 
 ## versions.tf
 Keeps Terraform and Provider versions/source information separate from infrastructure logic. For example:
